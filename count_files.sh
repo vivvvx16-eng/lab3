@@ -1,5 +1,5 @@
 #!/bin/bash
-
+# Updated version of count_files.sh
 # Скрипт підрахунку файлів у вказаній директорії
 
 TARGET_DIR="${1:-/etc}"
