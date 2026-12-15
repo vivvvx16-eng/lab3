@@ -1,19 +1,18 @@
 
-# Linux Lab Scripts
+# Linux Laboratory Works
 
-Колекція Bash-скриптів для лабораторних робіт
-з курсу "Системне програмування та адміністрування ОС".
+This repository contains laboratory works
+on Linux operating systems.
 
-## Вміст
+## Laboratory Works
 
-- `count_files.sh` - скрипт для підрахунку файлів у /etc
+- Lab 1 – GitHub account registration and configuration.
+- Lab 2 – Creating a Bash script for counting files.
+- Lab 3 – Linux practical tasks.
 
-## Використання
+## Technologies
 
-```bash
-./count_files.sh
-```
-
-## Автор
-
-Студент групи Мурашко Вероніка ПІ-242
+- Linux
+- Bash
+- Git
+- GitHub
